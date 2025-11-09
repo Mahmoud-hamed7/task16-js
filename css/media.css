@@ -1,0 +1,161 @@
+
+@media (max-width: 768px) {
+
+  .footer {
+    padding: 8% 4%;
+  }
+
+  
+  .footer > .d-flex {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 30px;
+  }
+
+  
+  .footer-part-1 {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-part-1 i {
+    margin: 5px;
+  }
+
+  
+  .footer-part-1 .padding {
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+  }
+
+  
+  .footer-part-2 {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    width: 100%;
+  }
+
+  .footer-part-2 p {
+    font-size: 16px;
+    margin: 5px 0;
+  }
+}
+
+
+
+@media (max-width: 767px) {
+
+
+  .d-flex {
+    flex-direction: column !important;
+    align-items: center !important;
+  }
+
+  
+  .w-50, .w-30, .w-25, .w-20 {
+    width: 100% !important;
+  }
+
+ 
+  .padding {
+    padding: 5% !important;
+  }
+
+  
+  .f-40 {
+    font-size: 26px !important;
+    text-align: center;
+  }
+
+  .f-20 {
+    font-size: 16px !important;
+  }
+
+ 
+  .btn, .page-five-but {
+    width: 80% !important;
+    height: 40px;
+    margin: 10px auto;
+    font-size: 16px;
+  }
+
+  
+  img {
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  .page-five-box {
+    position: static !important;
+    width: 100% !important;
+    margin-top: 10%;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  
+  .page-two-icon,
+  .page-three-icon,
+  .page-four-icon,
+  .page-five-icon,
+  .page-five-icon-box {
+    margin: 10px auto !important;
+  }
+
+ 
+  .footer {
+    text-align: center;
+    padding: 10% !important;
+  }
+}
+
+
+
+
+@media (max-width: 768px) {
+
+ 
+  nav {
+    justify-content: space-between;
+    padding: 15px 5%;
+  }
+
+ 
+  nav .j-c-around {
+    display: none;
+  }
+
+  
+  nav::after {
+    content: "";
+    display: inline-block;
+    width: 25px;
+    height: 2px;
+    background-color: #285E67;
+    box-shadow: 0 7px #285E67, 0 14px #285E67; 
+    
+    transition: 0.3s;
+  }
+
+  
+  
+  
+  nav .w-50:first-child {
+    justify-content: flex-start;
+  }
+
+  
+  nav h2 {
+    font-size: 20px;
+  }
+
+  nav i {
+    font-size: 10px;
+  }
+}
+
+
